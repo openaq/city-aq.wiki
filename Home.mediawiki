@@ -1,0 +1,245 @@
+=='''Purpose'''==
+The purpose of this Wiki is to provide a centralized location for data pertaining to air pollution in Ulaanbaatar, Mongolia. The site was created in order to benefit the local UB air pollution research community, scientists abroad looking for data on UB air pollution, and for general academic use. '''See something missing? You are encouraged to contribute information/data to this Wiki!''' 
+
+<font color=red>'''New Account Creation Procedure:</font>''' To reduce spam to the site, we are changing the procedure for account creation. Please email [http://cires.colorado.edu/blogs/mongolia/ Christa Hasenkopf] at Christa<dot>Hasenkopf><at>Colorado<dot>edu for an account.
+
+We would like to acknowledge funding from the National Science Foundation International Research Fellowship and the NSF-PEER program for their support in funding research related to this wiki.
+
+=='''Wiki News'''==
+*<font color=red>'''NEW UB AQ FACEBOOK AND TWITTER FEED </font> -  Start following [https://twitter.com/UB_Air UB_Air on  Twitter] or [https://www.facebook.com/UBAirQuality Facebook]!
+* <font color=red>'''MOST RECENT UPDATE TO NEWS PAGE (12 Jan 2014)</font>''' [http://ubairpollution.org/wiki/index.php?title=News Check it out!]
+* There is now a [http://ubairpollution.org/wiki/index.php?title=UB_Air_Pollution_Wiki#Picture_Gallery '''photo section'''] to the wiki, in which photos related to UB Air Pollution can be added. Thanks to John Stampfl for adding the section and contributing the first photo!
+
+=='''Recent Events/Proposal Calls/Presentations on UB Air Pollution'''==
+Please post upcoming presentations on UB Air Pollution studies (or related studies) here. Also, if a recent presenter wants to put up links to a powerpoint, that would be great too. 
+
+
+*'''Recent Events (presentations over 12 months old may be deleted):'''
+**[http://www.sfu.ca/ugaar/ Ulaanbaatar Gestation and Air Pollution Research (UGAAR) Study by Simon Fraser University] 
+** There was be a talk by Simon Fraser Prof. Ryan Allen on the health effects at the 22 Jan American Center Speaker Series. More information [http://www.mongoliacenter.org/index.php?option=com_frontpage&Itemid=1 here]
+** A Recent WHO Air Pollution Survey ranks UB as one of the most polluted cities in the world, in terms of PM10 and PM2.5. Check out [http://www.washingtonpost.com/world/asia-pacific/who-cities-in-iran-south-asia-among-worst-worldwide-for-pollution/2011/09/26/gIQA7renyK_story.html this article in the Washington Post]. Or check out the actual data set in the [http://ubairpollution.org/wiki/index.php?title=UB_Air_Pollution_Wiki#Data_Files Data Files] section below.
+** Download this flyer (pdf) in [http://ubairpollution.org/Presentations/UBAirPollutionFlyer_Mongolian.pdf Монгол Xэл],  [http://ubairpollution.org/Presentations/UBAirPollutionFlyer.pdf in English], and [http://ubairpollution.org/Presentations/UBAirPollutionFlyer_Mongolian_and_English.pdf combined], containing a short overview of air pollution in UB. Thanks to Gerelmaa G. for translating!
+** (Also listed under "DATA" below, thanks to John Stampfl): Check out the latest air quality conditions: [http://www.ub-air.info/ub-air/mn/laq.html Up-to-date Air Quality Measurments by the Air Quality Department, Capital City, Ulaanbaatar, Mongolia]
+**[http://ubairpollution.org/Presentations/ACMSJanuary2013.pdf Air Pollution in Ulaanbaatar: Public Health Impacts and Research Opportunities] by Prof. Ryan Allen at the American Center for Mongolia Studies Speaker Series, 22 Jan 2013
+** [http://www.christahasenkopf.com/wp-content/uploads/2013/01/AIR-POLLUTION.ppt UB air pollution presentation] by S. Lodoysamba at the Green Bell NGO in January 2013 (7mb)
+**'''USAID and NSF partner up to offer the [http://sites.nationalacademies.org/pga/dsc/peer/index.htm PEER] program!''' If you're a scientist from a developing country and know an NSF-supported scientist, you can team up with them to get funds to study in areas where NSF and USAID have mutual interests (e.g. global health issues, climate change impacts, and food security). 
+** In collaboration with the Mongolian Ministry of Health and the World Health Organization, Dr. Anne Riederer, a AAAS Sci & Tech fellow at the EPA, gave a workshop on Lifecycle Assessment, applied to stoves. The workshop was chocked full of resources (powerpoints, TRACI model, user manual, references).   There was also an interesting presentation about mass-implementation of new stoves this winter by Mr. Batsaikhan, Vice Director of Air Quality agency of the Capital City. '''Information from the workshop [http://ubairpollution.org/wiki/index.php?title=LCAWorkshop they can be accessed here].''' 
+**The National University of Mongolia hosted The 5th Annual International Workshop on Applications of Remote Sensing and Space Science, June 6-7, 2011. There were some presentations on air pollution. You can check out the schedule [http://ubairpollution.org/Agenda_RS_SS_2011.pdf here] or visit: http://ssmongolia.yolasite.com/
+** [http://ubairpollution.org/Presentations/ACMS_forweb.pptx ''Air Pollution Studies in Ulaanbaatar, Mongolia: First Steps''] by Christa Hasenkopf at [http://www.mongoliacenter.org/ ACMS] in May 2011. (Note: File is large: ~40Mb)
+
+=='''Peer-Reviewed Scientific Literature on UB Air Pollution'''==
+
+===2014===
+
+* [http://www.biomedcentral.com/1471-2393/14/146 Seasonal ambient air pollution correlates strongly with spontaneous abortion in Mongolia], ''BMC Pregnancy Childbirth''
+
+* [http://apallergy.org/DOIx.php?id=10.5415/apallergy.2014.4.1.25 Prevalence of asthma and allergic rhinitis among adult population in Ulaanbaatar, Mongolia], ''Asia Pacific Allergy''
+
+===2013===
+
+* (Commentary) [http://www.sciencedirect.com/science/article/pii/S0013935113000716 Environmental pollution in Mongolia: Effects across the lifespan], ''Environmental Research''
+
+* [http://www.tandfonline.com/doi/abs/10.1080/10962247.2013.776997?journalCode=uawm20#.Us1-0vRDsas Chemical characteristics of fine particulate matters measured during severe winter haze events in Ulaanbaatar, Mongolia], ''Journal of the Air & Waste Management Association''
+
+* [http://www.sciencedirect.com/science/article/pii/S0013935113000443 Land use patterns and SO2 and NO2 pollution in Ulaanbaatar, Mongolia], ''Environmental Research''
+
+* [http://link.springer.com/article/10.1007%2Fs11869-013-0198-7 Particulate pollution in Ulaanbaatar, Mongolia], ''Air Quality, Atmosphere & Health''
+
+===2012===
+
+* [http://www.worldscientific.com/doi/abs/10.1142/S0129083512400062  Air Particulate Matter Pollution in Ulaanbaatar City, Mongolia], ''International Journal of PIXE''
+* [http://www.sciencedirect.com/science/article/pii/S1352231012000830 Dust, biomass burning smoke, and anthropogenic aerosol detected by polarization-sensitive Mie lidar measurements in Mongolia], ''Atmospheric Environment''
+
+* [http://www.sciencedirect.com/science/article/pii/S1352231012007169 The influence of emission sources and meteorological conditions on SO2 pollution in Mongolia], ''Atmospheric Environment''
+
+===2011===
+
+* [http://www.atmospolres.com/articles/Volume2/issue2/APR-11-017.pdf Air particulate matter pollution in Ulaanbaatar, Mongolia: determination of composition, source contributions and source locations], ''Atmospheric Pollution Research''
+
+* [http://www.springerlink.com/content/n264p83028pgx76p/fulltext.pdf An assessment of air pollution and its attributable mortality in Ulaanbaatar, Mongolia], ''Air Quality, Atmosphere & Health''
+**'''A major conclusion from the paper: It estimates 1 in 10 deaths in Ulaanbaatar is attributable to the city's air pollution.'''
+**[http://www.sfu.ca/pamr/media-releases/2011/study-air-pollution-killing-ulaanbaatar-mongolia-residents.html A non-technical article on the paper] 
+
+*[http://onlinelibrary.wiley.com/doi/10.1111/j.1440-1843.2011.01958.x/abstract;jsessionid=CAABD1F81378ABB9B76734C76126AFF6.f03t03 Carbon monoxide pollution and lung function in urban compared with rural Mongolian children], ''Respirology''
+
+*[http://www.sciencedirect.com/science/article/pii/S1352231011007710 Chemical composition of urban airborne particulate matter in Ulaanbaatar], ''Atmospheric Environment''
+
+*[http://www.sciencedirect.com/science/article/pii/S0928765512000218 The willingness to pay for mortality risk reductions in Mongolia], ''Resource and Energy Economics''
+
+*(Not specifically on UB air pollution; nevertheless, important for understanding the ambient aerosol) [http://www.agu.org/pubs/crossref/2011/2011GL047494.shtml  What caused a recent increase in dust outbreaks over East Asia?], "Geophysical Research Letters"
+
+* [http://www.sciencedirect.com/science?_ob=GatewayURL&_origin=IRSSCONTENT&_method=citationSearch&_piikey=S1352231011001993&_version=1&md5=a17a957f3a9ea9dd635756f2761857a1 Hygroscopic property of water-soluble organic-enriched aerosols in Ulaanbaatar, Mongolia during the cold winter of 2007], ''Atmospheric Environment''
+
+* [http://www.ncbi.nlm.nih.gov/pubmed/21239046 Air pollution and meteorological processes in the growing dryland city of Urumqi (Xinjiang, China)], ''Sci. Total Environ.''
+**This study briefly mentions UB air pollution
+
+===2010===
+
+* [http://www.agu.org/pubs/crossref/2010/2010JD014339.shtml Organic and inorganic aerosol compositions in Ulaanbaatar, Mongolia, during the cold winter of 2007 to 2008: Dicarboxylic acids, ketocarboxylic acids, and α-dicarbonyls],'' Journal of Geophysical Research-Atmospheres''
+
+=='''Conference Proceedings, Abstracts and Webinars on UB Air Pollution'''==
+===2012===
+* Courtenay Engelke, Henrik Wallman, [http://www.pciaonline.org/webinars/Improved_Heating_Stoves_for_Air_Pollution_Reduction_in_Mongolia Improved Heating Stoves for Air Pollution Reduction in Mongolia] Webinar hosted by Winrock International and the U.S. EPA, July 12, 2012
+
+===2011===
+* S.Lodoysamba, C.Pemberton-Pigott, [http://active.cput.ac.za/energy/past_papers/DUE/2011/PDF/06.Lodoysamba%20S.pdf Mitigation of Ulaanbaatar city's Air Pollution-From Source Apportionment to Ultra-Low Emission Lignite Burning Stoves], [http://active.cput.ac.za/energy/past_papers/DUE/2011/PPT/01%20Prof%20Sereeter%20Lodoysamba.pdf The Presentation] Proceedings of International Conference on Domestic Use of Energy, 11-13 April 2011, Cape Peninsula University of Technology, Cape Town, South Africa
+
+===2010===
+* Lodoysamba S., Steinar Larssen, Gerelmaa. G., Li Liu, Shagjjamba, D. and Jostein Nygaard [http://www.dri.edu/images/stories/editors/leapfrog/techprog/Ie_3_Lodoysamba.pdf Results of PM Air Pollution Baseline and Source Apportionment Study of Ulaanbaatar City of Mongolia], Proceedings of A&WMA International Specialty Conference Leapfrogging Opportunities for Air Quality Improvement, May 10-14, 2010, Xi’An Shaanxi Province, China, p187-193 (~40Mb)
+
+=='''Organization Reports'''==
+
+===2014===
+*[https://www.dropbox.com/s/hrjpk2rkkxw454k/finalreport-mng-eep-aug14%20%281%29.pdf?dl=0 Impact Evaluation Results of the MCA Mongolia Energy and Environment Project Energy-Efficient Stove Subsidy Program] , Ulaanbaatar, Mongolia [https://www.dropbox.com/s/ydhkxdqlma078p5/finalreport-mng-eep-annex-aug14%20%281%29.pdf?dl=0 Annex] [https://www.dropbox.com/s/hrjpk2rkkxw454k/finalreport-mng-eep-aug14%20%281%29.pdf?dl=0 Mongol Hel]
+
+*[http://ehsdiv.sph.berkeley.edu/krsmith/publications/2014/UB%20Final%20Report%20-%20July%2010.pdf Air Pollution and Health in Ulaanbaatar] Final Project Report prepared for the Ministry of the Environment and Green Development, Ulaanbaatar, Mongolia
+
+===2012===
+*[http://www.osti.gov/scitech/servlets/purl/1165075/ Pilot Study of Fuel and Stove Use Behavior of Mongolian Ger Households ] Submitted to the Millennium Challenge Corporation
+
+===2011===
+*[http://ubairpollution.org/Papers/WorldBank2011_UB_report.pdf Air quality analysis of Ulaanbaatar : improving air quality to reduce health impacts], The World Bank
+
+===2009===
+* [http://siteresources.worldbank.org/EXTEAPASTAE/Resources/Mongolia-Heating-poor-peri-urban-ger-areas-Ulanbaataar-ASTAE-October09.pdf Mongolia Heating in Poor, Peri-urban Ger Areas of Ulaanbaatar], The World Bank
+** [http://siteresources.worldbank.org/EXTEAPASTAE/Resources/Mongolia-Heating-Appendices-A-J-ASTAE_October09.pdf Appendices]
+*[http://siteresources.worldbank.org/INTMONGOLIA/Resources/Air_pollution_final_report.pdf Air Pollution in Ulaanbaatar Initial Assessment of Current Situation and Effects of Abatement Measures], The World Bank
+
+===2007===
+* [http://www.urbanemissions.info/images/UEI/publications/2007%20-%20Urban%20Air%20Poll%20Analysis%20for%20Ulaanbaatar%20Mongolia.pdf Urban Air Pollution Analysis for Ulaanbaatar], The World Bank Consultant Report, Sarath Guttikunda
+
+* [http://geodata.rrcap.unep.org/envt_outlook_reports/UB_EnvironmentOutlookReport2007.pdf  2007-ENVIRONMENTAL OUTLOOK OF THE ULAANBAATAR CITY], United Nations Environment Program
+
+===2006===
+* [http://www.google.com/url?sa=t&source=web&cd=7&ved=0CEwQFjAG&url=http%3A%2F%2Fcleanairinitiative.org%2Fportal%2Fsystem%2Ffiles%2Fdocuments%2Fmongolia_0.pdf&rct=j&q=air%20pollution%20ulaanbaatar%20adb&ei=L-OwTZ_XDcrOiALar9WvBg&usg=AFQjCNG_Si-hf-sQBY1m3kG5ayvyj3RLRw&sig2=0t_FSitCQ0BRRlctptKaLQ Country Synthesis Report on Urban Air Quality Managment - Mongolia], Asian Development Bank & Clean Air Initiative for Asian Cities (Discussion Draft)
+
+===2005===
+* [http://www.esmap.org/esmap/sites/esmap.org/files/Impact%20of%20Improved%20Stoves%20on%20Indoor%20Air%20Quality%20in%20Ulaanbaatar%20Mongolia.pdf  Impact of Improved Stoves on Indoor Air Quality in Ulaanbaatar, Mongolia], esmap.org (supported by World Bank)
+
+===2004===
+*  [http://www.wpro.who.int/internet/resources.ashx/EHH/air/Report_+IAQs_Enkhtsesteg_17.8.05.pdf HEALTH RISK ASSESSMENT OF INDOOR AIR QUALITY], World Health Organization
+
+===2002===
+* [http://www.rrcap.unep.org/pub/soe/mongolia_air.pdf MONGOLIA : STATE OF THE ENVIRONMENT 2002], United Nations Environment Program
+
+=='''Data Files '''==
+===Miscellaneous===
+*[http://www.ub-air.info/ub-air/mn/laq.html Up-to-date Air Quality Measurments by the Air Quality Department, Capital City, Ulaanbaatar, Mongolia]
+* [http://www.who.int/phe/health_topics/outdoorair/databases/en/index.html WHO Global Outdoor Air Pollution Survey Database]
+* Joe Flasher's UB Air Pollution API (that calls data from the ub-air.info site): http://ubdata.cloudfoundry.com/
+===Lodoysamba-Hasenkopf PEER Project Preliminary Data===
+'''Please Note:''' This data is preliminary, unofficial, and subject to changes pending further analysis. Please contact Lodoysamba or Hasenkopf below before citing or using and/or if you have any questions. 
+*[http://www.christahasenkopf.com/wp-content/uploads/2013/01/Graph_PrelimPM.pdf  Preliminary PM10 and PM2.5 monthly average measurements at Zuun Ail] (Please contact Lodoysamba@gmail.com before citing or using)
+*[http://ubairpollution.org/wiki/index.php?title=File:Graph_PrelimBC_alt.png Preliminary BC monthly average measurements at Zuun Ail, Sansar, and NUM] (Please contact Christa.Hasenkopf@gmail.com before citing or using)
+*[http://ubairpollution.org/wiki/index.php?title=File:Updated_pm25_za.png Updated Preliminary PM2.5 monthly average measurements at Zuun Ail] (Please contact Lodoysamba@gmail.com before citing or using)
+
+=='''Peer-Reviewed Literature on Air Pollution/Atmospheric Science(Review/General Papers)'''==
+(listed in chronological order)
+*[http://www.aeaweb.org/articles.php?doi=10.1257/aer.101.5.1649 Environmental Accounting for Pollution in the United States Economy ] (Nicholas Z. Muller, Robert Mendelsohn and William Nordhaus , [http://www.aeaweb.org/aer/index.php ''The American Economic Review''], 2011)
+*[http://ubairpollution.org/Papers/General_and_Review/Ramanathan_2009.pdf Air pollution, greenhouse gases and climate change: Global and regional perspectives] (Ramanathan & Feng, [http://www.elsevier.com/wps/find/journaldescription.cws_home/246/description#description ''Atmospheric Environment''], 2009)
+*[http://ubairpollution.org/Papers/General_and_Review/Parrish_2009.pdf Clean Air for Megacities] (Parrish & Zhu, [http://www.sciencemag.org/ ''Science''], 2009) 
+*[http://www.youtube.com/watch?v=sWg2jbWJlgI''University of Michigan'' Inhaling a heart attack: How air pollution can cause heart disease] 2009)
+*[http://ubairpollution.org/Papers/General_and_Review/Ramanathan_2008.pdf Review article on Black Carbon's effect on Global and Regional Climate] (Ramanthan & Carmichael, [http://www.nature.com/ ''Nature''], 2008)
+*[http://ubairpollution.org/Papers/General_and_Review/Andreae_2008.pdf Review on Aerosol as CCN] (Andreae & Rosenfeld, [http://www.elsevier.com/wps/find/journaldescription.cws_home/503329/description#description ''Earth-Science Reviews''], 2008)
+*[http://ubairpollution.org/Papers/General_and_Review/rosenfeld_2008.pdf Flood or Drought: How Do Aerosols Affect Precipitation? - A Review] (Rosenfeld, et al., [http://www.sciencemag.org/ ''Science''], 2008)
+*[http://ubairpollution.org/Papers/General_and_Review/Bond_2006.pdf Excellent review on optical properties of Black Carbon] (Bond & Bergstrom, [http://www.tandf.co.uk/journals/titles/02786826.asp ''Aerosol Sci & Tech''], 2005)
+*[http://ehp03.niehs.nih.gov/article/fetchArticle.action?articleURI=info:doi/10.1289/ehp.001081051 Particle Concentrations in Urban Microenvironments] (Levy et al., [http://ehp03.niehs.nih.gov/home.action ''Environmental Health Perspectives''], 2000)
+*[http://www.nature.com/jes/journal/v9/n3/pdf/7500040a.pdf Monitoring Personal Fine Particle Exposure with a Particle Counter] (Brauer et al., Journal of Exposure Analysis and Environmental Edidemiology,1999)
+*[http://wvuscholar.wvu.edu:8881//exlibris/dtl/d3_1/apache_media/L2V4bGlicmlzL2R0bC9kM18xL2FwYWNoZV9tZWRpYS80NzEz.PDF Characterization of Particulate Matter and Hydrocarbon Emissions from In-Use Heavy-Duty Diesel Engines] (Bulgarski, University of West Virginia, 1999)
+*[http://ubairpollution.org/Papers/General_and_Review/twomey1990.pdf Classic paper on the Twomey Effect] (Twomey, [http://www.elsevier.com/wps/find/journaldescription.cws_home/246/description#description ''Atmospheric Environment''], 1990)
+
+=='''Useful Links'''==
+[http://www.agaar.mn/ Air Quality, The National Committee for the Reduction of Air Pollution, Ulaanbaatar, Mongolia]
+
+[http://airquality.ub.gov.mn/ Air Quality Department, Capital City, Ulaanbaatar, Mongolia]
+
+[http://caf.mn/ Clean Air Foundation, the Special Foundation of the Government of Mongolia]
+
+[http://www.cleanair.mn/ The Clean Air Project, MCA-Mongolia]
+
+[http://www.urbanemissions.info/model-tools/sim-air/ulaanbataar-mongolia.html urbanemissions.info - Mongolia]
+
+[http://www.mcc.gov/pages/countries/program/mongolia-compact MCC-EEP Program]
+
+[http://www.wpro.who.int/mongolia/en/index.html WHO Mongolia]
+
+[http://www.worldbank.org.mn/WBSITE/EXTERNAL/COUNTRIES/EASTASIAPACIFICEXT/MONGOLIAEXTN/0,,menuPK:327714~pagePK:141159~piPK:141110~theSitePK:327708,00.html World Bank - Mongolia]
+
+[http://www.adb.org/Mongolia/main.asp Asian Development Bank - Mongolia]
+
+[http://www.gtz.de/en/weltweit/asien-pazifik/612.htm GTZ - Mongolia]
+
+[http://www.undp.mn/UNDPMongolia.html United Nations Development Programme - Mongolia]
+
+[http://www.stateoftheair.org/2011/city-rankings/most-polluted-cities.html American Lung Association - USA]
+
+[http://www.cdc.gov/ US Government Center for Disease Control - USA]
+
+[http://www.cdc.gov/nceh/airpollution/ Air Pollution website at the US CDC - USA]
+
+[http://ehp03.niehs.nih.gov/home.action Environmental Health Perspectives Journal - USA]
+
+[http://www.epa.gov/pm/ US Environmental Protection Agency, Particulate Matter webpage - USA]
+
+[http://www.epa.gov/ US Environmental Protection Agency homepage - USA]
+
+[http://www.epa.gov/air/airpollutants.html US Environmental Protection Agency Air Pollution webpage - USA]
+
+[http://www.acmt.net/ACMT_Webinars.html American College of Medical Toxicology - USA]
+
+[http://www.sparetheair.org/ Spare the Air in San Francisco - USA]
+
+[http://www.airnow.gov/ U.S. EPA, NOAA, NPS, tribal, state, and local agencies information site - USA]
+
+=='''Site Use Tracking'''==
+Check out the map below which shows the 688 cities from the 88 countries around the world that have produced approximately 76,500 hits since late April 2011!   Do you know some important information missing from this site? Contribute and help share it across the world! ''(Source: Google Analytics, updated 29 Jul 2013)''
+
+[[File:Screen_Shot_2013-07-29_at_11.57.17_AM.jpg]]
+
+=='''Picture Gallery'''==
+
+==='''UB Air Pollution Photos Taken by UB community'''===
+
+
+{| border="1" align="center" style="text-align:center;"
+|[[File:Power_plants_Nov_2011.jpg|250px|thumb|center|Power Plants in November 2011, Picture Courtesy John Stampfl]]
+|[[File:15Nov2011_sansartunnel_small.jpg|200px|thumb|center|From Sansar Tunnel on 15 Nov 2011. That is not fog you see - it is pollution. Specifically, particulate matter. What you can't see are high levels of other toxic gases. According to 24-hour averages for 15 Nov 2011, reported [http://www.ub-air.info/ub-air/mn/laq/average-24h.html here], PM10 is about 2x international standards, PM2.5 is 4x, SO2 is 4x. I'm comparing to  [http://www.who.int/mediacentre/factsheets/fs313/en/index.html World Health Organization standards]. Picture taken by Christa Hasenkopf]]
+|[[File:1Dec2011 Sansar.JPG|250px|thumb|center|From Sansar Apartment on 1 Dec 2011, Picture taken by Joseph Flasher]]
+|-
+|[[File:Georgesphoto.jpg|250px|thumb|center|Photo taken south of downtown UB on 20 November 2011, Picture taken by George Economides]]
+|[[File:P1050191.JPG|250px|thumb|center|Photo taken driving in UB, December 2011, Picture taken by Tsevlee Economides]]
+|[[File:P1050194.JPG|250px|thumb|center|Photo taken driving north, just south of UB center, December 2011, Picture taken by Tsevlee Economides]]
+|-
+|[[File:P1050002.JPG|250px|thumb|center|Photo taken in Dec 2011 by Tsevlee Economides]]
+| [[File:IMG 0264.JPG|250px|thumb|center|Photo taken in early 2007, looking at UB from Bogd Khan by Shelagh Rosenthal]]
+| [[File:IMG 0233.JPG|250px|thumb|center|Photo taken in mid-Dec 2011 at Star Apartments in UB by Shelagh Rosenthal]]
+|-
+| [[File:IMG 7655-1.jpg|250px|thumb|center|Photo taken one evening in Ulaanbaatar during Winter 2010/2011 by Hunter J. Causey]]
+| [[ File:IMG 7171-1.jpg|250px|thumb|center|A man lighting a traditional ger stove during Winter 2010/2011 by Hunter J. Causey]]
+| [[ File:Knapp photo.png|250px|thumb|center| A smoggy day in UB, looking toward the Blue Sky Tower during Winter 2011/2012 by Lauren Knapp]]
+|-
+|[[ File:Nearpark_11Dec2011.jpg|250px|thumb|center|A photo taken in the morning from an apartment east of the Amusement Park, 11 Dec 2011, Picture taken by Tsolmon]]
+|[[ File:31Jan2012.jpg|250px|thumb|center|A photo taken in the morning from airplane down to the UB, only the power plant chimney was visible, 31 Jan 2012, Picture taken by Solongo]]
+|[[File:Amartaivan12032011.jpg|250px|thumb|center|A photo taken from a plane above Ulaanbaatar. Emissions from one of UB's coal-fired combined heat and power plants is visible above the cloud deck, 03 Dec 2011, Picture taken by Amartaivan Ts.]]
+|-
+|[[File:Ipod 477.JPG|250px|thumb|center|On the way to the Chinggis Khaan Airport, Mid-March 2012, Picture taken by Oyu Choijamts]]
+|[[File:Sept112011 UB 7.jpg|250px|thumb|center|A photo taken from a plane above Ulaanbaatar. 11 Sept 2011, Picture taken by Vicki Christini]]
+|[[File:PM soyee.jpg|250px|thumb|center|From an apartment window on the Big Ring Road, 20 Nov 2012, Picture taken by Soyee Chiu]]
+|-
+|[[File:Otgoo.jpg|250px|thumb|center|Taken on the work commute home. 10 Jan 2013, Picture taken by Otgonbaatar Tsedendemberel]]
+|[[File:Froit.jpg|250px|thumb|center|TTen am, taken from a doorstep in lower-East Gandan, close to West 4-Zam, 14 Jan 2013, Picture taken by Froit VanderHarst..]]
+|[[File:Jake.jpeg|250px|thumb|center| A boy on his way to school in UB. Submitted Jan 2013, Picture taken by John Mark King]]
+|-
+|}
+
+==='''UB Air Pollution Photos Elsewhere Online''' ===
+''(Thanks to Delgerzul Lodoysamba for these contributions)''
+
+** [http://www.demotix.com/sites/default/files/imagecache/large_610x456_scaled/photos/212349.jpg Evening, Winter 2008]
+** [http://blogs.worldbank.org/files/eastasiapacific/blog_mn_pollution1.jpg Late November 2007]
+** [http://blogs.worldbank.org/files/eastasiapacific/blog_mn_pollution2.jpg Ger District, unspecified date]
+** [http://blogs.worldbank.org/files/eastasiapacific/blog_mn_pollution3.jpg Powerplant, unspecified date]
+** [http://rising.globalvoicesonline.org/files/2010/03/Nomad-green-smog-ulaanbaater-640x480.jpg Unspecified date]
+** [http://www.journeyetc.com/wp-content/uploads/2010/12/Ulaanbaatar.jpg From Sukhbaatar Square, Unspecified date]
+** [http://www.mongolia-attractions.com/images/ulaanbaatar-air-pollution-21223747.jpg Unspecified date]
+** [http://totobobo.com/blog/wp-content/uploads/2011/03/Ulaanbaatar-Mongolia-3.jpg Unspecified date]
